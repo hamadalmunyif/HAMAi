@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "provider": "huggingface",
+  "policy": {
+    "maxCost": 0,
+    "privateAudioExternal": false
+  },
+  "candidates": [
+    {
+      "id": "nielsr/audiosep-demo",
+      "revision": "9188caa202a0d31845367e4dad8bb5549eddb4ba",
+      "file": "pytorch_model.bin",
+      "bytes": 957134817,
+      "declaredLicense": "apache-2.0",
+      "gated": false,
+      "ready": false,
+      "blockers": [
+        "upstream provenance and license review",
+        "trusted SHA-256",
+        "local inference test"
+      ]
+    },
+    {
+      "id": "facebook/sam-audio-small",
+      "revision": "20b65f56888142eebe7c37448c6f6b3b32600e9b",
+      "gated": "manual",
+      "ready": false,
+      "blockers": [
+        "access approval",
+        "license review",
+        "runtime test"
+      ]
+    },
+    {
+      "id": "audo/AudioSep",
+      "revision": "891454f4cb60363dd67fdef052508d4866ad42f3",
+      "gated": false,
+      "ready": false,
+      "blockers": [
+        "artifact inspection",
+        "license review",
+        "runtime test"
+      ]
+    }
+  ],
+  "spaces": [
+    {
+      "id": "teamup-tech/AudioSep",
+      "hardware": "cpu-basic",
+      "stage": "RUNNING",
+      "mcpTools": 0,
+      "ready": false
+    },
+    {
+      "id": "JusperLee/Hive",
+      "hardware": "zero-a10g",
+      "stage": "RUNNING",
+      "ready": false
+    }
+  ]
+}

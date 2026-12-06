@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "engines": [
+    {
+      "id": "demucs",
+      "package": "demucs",
+      "module": "demucs",
+      "task": "group-separation",
+      "upstream": "https://github.com/facebookresearch/demucs"
+    },
+    {
+      "id": "audio-separator",
+      "package": "audio-separator",
+      "module": "audio_separator",
+      "task": "group-separation",
+      "upstream": "https://github.com/nomadkaraoke/python-audio-separator"
+    },
+    {
+      "id": "basic-pitch",
+      "package": "basic-pitch",
+      "module": "basic_pitch",
+      "task": "transcription",
+      "upstream": "https://github.com/spotify/basic-pitch"
+    },
+    {
+      "id": "librosa",
+      "package": "librosa",
+      "module": "librosa",
+      "task": "analysis",
+      "upstream": "https://github.com/librosa/librosa"
+    },
+    {
+      "id": "onnxruntime",
+      "package": "onnxruntime",
+      "module": "onnxruntime",
+      "task": "inference",
+      "upstream": "https://github.com/microsoft/onnxruntime"
+    },
+    {
+      "id": "fluidsynth",
+      "executable": "fluidsynth",
+      "task": "render",
+      "upstream": "https://github.com/FluidSynth/fluidsynth"
+    },
+    {
+      "id": "audiosep",
+      "task": "target-separation",
+      "upstream": "https://github.com/Audio-AGI/AudioSep",
+      "manual": true
+    },
+    {
+      "id": "ffmpeg",
+      "executable": "ffmpeg",
+      "task": "processing",
+      "upstream": "https://github.com/FFmpeg/FFmpeg"
+    }
+  ]
+}
