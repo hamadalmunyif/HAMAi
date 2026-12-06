@@ -1,0 +1,38 @@
+{
+  "scope": "local synthetic audio smoke test",
+  "ffmpeg": {
+    "status": "passed",
+    "codec": "pcm_s16le",
+    "sampleRate": 44100,
+    "durationSeconds": 1
+  },
+  "librosa": {
+    "version": "0.11.0",
+    "status": "passed",
+    "expectedHz": 440,
+    "medianHz": 440.5891590399287
+  },
+  "torch": {
+    "version": "2.10.0+cpu",
+    "status": "passed",
+    "tensorSum": 3,
+    "cuda": false
+  },
+  "demucs": {
+    "status": "import-only",
+    "checkpointCache": "empty"
+  },
+  "basicPitch": {
+    "status": "blocked",
+    "pipIndex": "No matching distribution found"
+  },
+  "audiosep": {
+    "status": "not-tested",
+    "requires": "checkpoint and compatible environment"
+  },
+  "onnxruntime": {
+    "status": "not-installed"
+  },
+  "oudIsolation": "not-performed",
+  "privateAudioUploaded": false
+}
