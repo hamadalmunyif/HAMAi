@@ -1,0 +1,13 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {route,replacementGate}=require('../core/capability-router');
+const good={tested:true,licenseReviewed:true,cost:0};
+test('missing runtime blocks',()=>assert.equal(route('target-separation').status,'blocked'));
+test('untested engine blocks',()=>assert.equal(route('target-separation',['audiosep'],{audiosep:{...good,tested:false}}).selected,null));
+test('unreviewed license blocks',()=>assert.equal(route('target-separation',['audiosep'],{audiosep:{...good,licenseReviewed:false}}).selected,null));
+test('paid engine blocks',()=>assert.equal(route('target-separation',['audiosep'],{audiosep:{...good,cost:1}}).selected,null));
+test('unknown cost blocks',()=>assert.equal(route('target-separation',['audiosep'],{audiosep:{tested:true,licenseReviewed:true}}).selected,null));
+test('eligible fallback selected',()=>assert.equal(route('target-separation',['audiosep'],{audiosep:good}).selected,'audiosep'));
+test('group separation is not target separation',()=>assert.equal(route('target-separation',['demucs'],{demucs:good}).selected,null));
+test('missing isolation blocks replacement',()=>assert.equal(replacementGate({residualAuditioned:true,timingVerified:true,replacementAuditioned:true}).accepted,false));
+test('all evidence required',()=>assert.equal(replacementGate({targetIsolated:true,residualAuditioned:true,timingVerified:true,replacementAuditioned:true}).accepted,true));
