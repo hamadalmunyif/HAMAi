@@ -1,0 +1,58 @@
+{
+  "policy": {
+    "maxCost": 0,
+    "privateAudioExternal": false,
+    "unknownCost": "block"
+  },
+  "providers": [
+    {
+      "id": "local",
+      "mode": "local",
+      "status": "probe-required"
+    },
+    {
+      "id": "github-actions",
+      "mode": "ci",
+      "status": "public-repo-only",
+      "gpu": false
+    },
+    {
+      "id": "colab",
+      "mode": "interactive",
+      "status": "quota-and-user-session-required"
+    },
+    {
+      "id": "kaggle",
+      "mode": "interactive",
+      "status": "quota-and-account-required"
+    },
+    {
+      "id": "huggingface",
+      "mode": "remote",
+      "status": "eligibility-and-quota-required"
+    },
+    {
+      "id": "browser",
+      "mode": "local",
+      "status": "webgpu-probe-required"
+    }
+  ],
+  "libraries": [
+    {
+      "id": "audiosep",
+      "source": "https://github.com/Audio-AGI/AudioSep"
+    },
+    {
+      "id": "demucs",
+      "source": "https://github.com/facebookresearch/demucs"
+    },
+    {
+      "id": "basic-pitch",
+      "source": "https://github.com/spotify/basic-pitch"
+    },
+    {
+      "id": "audio-separator",
+      "source": "https://github.com/nomadkaraoke/python-audio-separator"
+    }
+  ]
+}
