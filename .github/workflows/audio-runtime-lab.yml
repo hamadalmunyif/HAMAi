@@ -1,0 +1,27 @@
+name: Audio runtime lab
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify synthetic evidence
+        run: python3 -m unittest discover -s tests -p 'test_audio_evidence.py' -v
+      - name: Probe pinned public model metadata
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          revision = "9188caa202a0d31845367e4dad8bb5549eddb4ba"
+          url = "https://huggingface.co/api/models/nielsr/audiosep-demo/revision/" + revision
+          with urllib.request.urlopen(url, timeout=30) as response:
+              data = json.load(response)
+          assert data["sha"] == revision
+          print(json.dumps({"revision": revision, "gated": data.get("gated"), "metadata_reachable": True, "inference_tested": False}))
+          PY
