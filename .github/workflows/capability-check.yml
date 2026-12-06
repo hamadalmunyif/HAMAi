@@ -1,7 +1,9 @@
 name: Capability checks
 on:
   push:
-    branches: [feature/capability-intelligence]
+    branches: [main, feature/capability-intelligence]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,4 +20,4 @@ jobs:
       - run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - run: python3 integrations/check.py
       - run: python3 runtimes/local_worker.py probe
-      - run: python3 -m py_compile integrations/model_acquisition.py
+      - run: python3 -m compileall -q integrations runtimes
