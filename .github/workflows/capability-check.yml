@@ -1,0 +1,16 @@
+name: Capability checks
+on:
+  push:
+    branches: [feature/capability-intelligence]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test tests/capability-router.test.js
+      - run: python3 runtimes/probe.py
