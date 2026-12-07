@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": "وافي وافي",
+  "tempo_policy": "preserve_source",
+  "vocal_policy": "preserve_timeline",
+  "continuous_pulse": true,
+  "private_audio_external": false,
+  "presets": [
+    {
+      "id": "A",
+      "name": "Najdi Rayeh",
+      "lead": "rababa",
+      "responses": [
+        "semsimiyya",
+        "ney"
+      ],
+      "percussion": [
+        "zir",
+        "mirjaf",
+        "misqa"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Najdi Caribbean",
+      "lead": "piano",
+      "responses": [
+        "steelpan"
+      ],
+      "percussion": [
+        "conga",
+        "bongos",
+        "zir"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Eastern orchestra",
+      "lead": "qanun",
+      "responses": [
+        "violin",
+        "cello",
+        "accordion",
+        "mizmar"
+      ],
+      "percussion": [
+        "zir",
+        "duff"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Future Najdi",
+      "lead": "oriental organ",
+      "responses": [
+        "digital pluck",
+        "piano"
+      ],
+      "percussion": [
+        "zir",
+        "electronic drums"
+      ]
+    }
+  ],
+  "required": [
+    "verified_vocal_stem",
+    "verified_tempo_grid",
+    "transcribed_melody",
+    "instrument_renderer",
+    "audition"
+  ],
+  "status": "planned",
+  "execution_performed": false
+}
