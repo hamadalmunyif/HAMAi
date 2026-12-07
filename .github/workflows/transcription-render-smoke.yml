@@ -19,7 +19,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y fluidsynth timgm6mb-soundfont ffmpeg
-          python -m pip install basic-pitch==0.4.0
+          python -m pip install 'numpy==1.26.4' basic-pitch==0.4.0
       - name: Generate synthetic fixture
         run: |
           python - <<'PY'
@@ -32,6 +32,7 @@ jobs:
           mkdir result
           basic-pitch result fixture.wav
           test -s result/fixture_basic_pitch.mid
+          python -c "import pretty_midi; m=pretty_midi.PrettyMIDI('result/fixture_basic_pitch.mid'); assert sum(len(i.notes) for i in m.instruments)>0"
           fluidsynth -ni /usr/share/sounds/sf2/TimGM6mb.sf2 result/fixture_basic_pitch.mid -F result/render.wav -r 44100
           python - <<'PY'
           import soundfile as sf, numpy as np
