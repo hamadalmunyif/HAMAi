@@ -15,6 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node --test tests/capability-router.test.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install --only-binary=:all: numpy==1.26.4 scipy==1.13.1
       - run: python3 runtimes/probe.py
 
       - run: python3 -m unittest discover -s tests -p 'test_*.py' -v
