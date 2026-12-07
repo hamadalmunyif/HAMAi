@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "policy": {
+    "maxCost": 0,
+    "privateAudioExternal": false,
+    "requirePinnedRevision": true,
+    "requireWeightLicense": true,
+    "requireAudition": true
+  },
+  "candidates": [
+    {
+      "id": "midigpt",
+      "upstream": "https://github.com/Metacreation-Lab/MIDI-GPT",
+      "codeLicense": "MIT",
+      "weightsLicense": "Metacreation Non-Commercial Research License",
+      "tasks": [
+        "bar-infill",
+        "multitrack-composition"
+      ],
+      "commercial": false,
+      "ready": false
+    },
+    {
+      "id": "yue2",
+      "upstream": "https://github.com/neihyud/YuE",
+      "tasks": [
+        "symbolic-planning",
+        "audio-generation"
+      ],
+      "ready": false
+    },
+    {
+      "id": "mulacover",
+      "upstream": "https://github.com/HeartMuLa/heartlib",
+      "tasks": [
+        "melody-conditioned-arrangement"
+      ],
+      "ready": false
+    },
+    {
+      "id": "transfolk",
+      "upstream": "https://github.com/BrianComposer/TransFolk",
+      "tasks": [
+        "folk-melody"
+      ],
+      "ready": false
+    }
+  ],
+  "requiredEvidence": [
+    "pinned_revision",
+    "weight_digest",
+    "license_review",
+    "local_inference",
+    "locked_track_preservation",
+    "maqam_validation",
+    "audition"
+  ]
+}

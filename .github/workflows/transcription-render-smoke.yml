@@ -1,0 +1,46 @@
+name: Transcription render smoke
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install engines
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fluidsynth timgm6mb-soundfont ffmpeg
+          python -m pip install 'numpy==1.26.4' basic-pitch==0.4.0
+      - name: Generate synthetic fixture
+        run: |
+          python - <<'PY'
+          import numpy as np, soundfile as sf
+          t=np.arange(22050)/22050
+          sf.write('fixture.wav',np.concatenate([.3*np.sin(2*np.pi*f*t)*np.sin(np.pi*t)**2 for f in [220,330,440,330]]),22050)
+          PY
+      - name: Transcribe and render
+        run: |
+          mkdir result
+          basic-pitch result fixture.wav
+          test -s result/fixture_basic_pitch.mid
+          python -c "import pretty_midi; m=pretty_midi.PrettyMIDI('result/fixture_basic_pitch.mid'); assert sum(len(i.notes) for i in m.instruments)>0"
+          fluidsynth -ni /usr/share/sounds/sf2/TimGM6mb.sf2 result/fixture_basic_pitch.mid -F result/render.wav -r 44100
+          python - <<'PY'
+          import soundfile as sf, numpy as np
+          x,r=sf.read('result/render.wav')
+          assert r==44100 and len(x)>0 and np.isfinite(x).all() and np.max(np.abs(x))>0
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-transcription-render
+          path: result/
+          retention-days: 3

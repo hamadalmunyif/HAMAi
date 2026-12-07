@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "policy": {
+    "privateAudioExternal": false,
+    "maxCost": 0
+  },
+  "engines": [
+    {
+      "id": "demucs-rs",
+      "upstream": "https://github.com/nikhilunni/demucs-rs",
+      "runtime": "webgpu-wasm",
+      "codeLicense": "Apache-2.0",
+      "tasks": [
+        "group-separation"
+      ],
+      "ready": false
+    },
+    {
+      "id": "web-audio-separation",
+      "upstream": "https://github.com/incidentist/web-audio-separation",
+      "runtime": "onnx-web",
+      "codeLicense": "MIT",
+      "tasks": [
+        "group-separation"
+      ],
+      "ready": false
+    }
+  ],
+  "required": [
+    "pinned_revision",
+    "model_license_review",
+    "weight_digest",
+    "device_inference",
+    "stem_audition"
+  ]
+}

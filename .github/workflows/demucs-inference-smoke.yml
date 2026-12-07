@@ -1,0 +1,47 @@
+name: Demucs inference smoke
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install research runtime
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 torchaudio==2.5.1
+          python -m pip install demucs==4.0.1 soundfile==0.13.1
+          python -c 'import torchaudio; assert "soundfile" in torchaudio.list_audio_backends()'
+      - name: Run synthetic audio inference
+        env:
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -eu
+          mkdir -p models
+          curl --fail --silent --show-error --proto '=https' --max-time 180 --max-filesize 120000000 -o models/955717e8-8726e21a.th https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th
+          echo '8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4  models/955717e8-8726e21a.th' | sha256sum -c -
+          python - <<'PY'
+          import torch, torchaudio
+          t=torch.arange(44100*4)/44100
+          x=.15*torch.sin(2*torch.pi*220*t)+.1*torch.sin(2*torch.pi*440*t)
+          torchaudio.save("fixture.wav",torch.stack([x,x]),44100)
+          PY
+          python -m demucs --repo models -n 955717e8 -d cpu --shifts 0 --float32 -o result fixture.wav
+          python - <<'PY'
+          import torch, torchaudio
+          from pathlib import Path
+          x,sr=torchaudio.load("fixture.wav")
+          stems=[]
+          for name in ("vocals","drums","bass","other"):
+              y,r=torchaudio.load(Path("result/955717e8/fixture")/(name+".wav"))
+              assert r==sr and y.shape==x.shape and torch.isfinite(y).all()
+              stems.append(y)
+          print({"shape":list(x.shape),"sample_rate":sr,"reconstruction_rms":float((sum(stems)-x).square().mean().sqrt()),"separation_quality_proven":False})
+          PY

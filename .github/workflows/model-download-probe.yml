@@ -1,0 +1,23 @@
+name: Model download probe
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download official research checkpoint and compute digest
+        run: |
+          set -eu
+          f="$(mktemp)"
+          trap 'rm -f "$f"' EXIT
+          curl --fail --silent --show-error --proto '=https' --max-time 180 --max-filesize 120000000 -o "$f" https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th
+          digest="$(sha256sum "$f" | cut -d ' ' -f1)"
+          case "$digest" in 8726e21a*) ;; *) exit 1;; esac
+          printf 'sha256=%s bytes=%s\n' "$digest" "$(wc -c < "$f")"
+          echo 'Research probe only; no inference, redistribution, or commercial approval.'

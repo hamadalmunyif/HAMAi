@@ -1,0 +1,32 @@
+name: Windows runtime smoke
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    if: github.event.repository.private == false
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Create synthetic fixture
+        shell: pwsh
+        run: |
+          python -c "import wave,math,struct; w=wave.open('fixture.wav','wb'); w.setparams((2,2,44100,0,'NONE','not compressed')); w.writeframes(b''.join(struct.pack('<hh',v,v) for i in range(44100*4) for v in [int(4000*math.sin(2*math.pi*220*i/44100))])); w.close()"
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture failed' }
+      - name: Execute local installer
+        shell: pwsh
+        run: ./runtimes/prepare_windows.ps1 -Audio ./fixture.wav
+      - name: Validate output
+        shell: pwsh
+        run: |
+          $root = Join-Path $env:LOCALAPPDATA 'HAMAi-runtime'
+          $python = Join-Path $root 'venv/Scripts/python.exe'
+          & $python -c "import pathlib,os,soundfile as sf,numpy as np; p=pathlib.Path(os.environ['LOCALAPPDATA'])/'HAMAi-runtime'; files=list(p.glob('results-*/955717e8/fixture/*.wav')); assert {f.stem for f in files}=={'vocals','drums','bass','other'} and len(files)==4; x,s=sf.read('fixture.wav'); ys=[sf.read(f) for f in files]; assert all(r==s and y.shape==x.shape and np.isfinite(y).all() for y,r in ys); print('reconstruction RMS',np.sqrt(np.mean((sum(y for y,r in ys)-x)**2)))"
+          if ($LASTEXITCODE -ne 0) { throw 'Output validation failed' }
