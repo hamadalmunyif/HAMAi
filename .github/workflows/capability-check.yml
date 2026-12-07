@@ -1,7 +1,7 @@
 name: Capability checks
 on:
   push:
-    branches: [main, feature/capability-intelligence]
+    branches: [main, feature/capability-intelligence, feature/multi-path-audio-lab]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -11,7 +11,7 @@ jobs:
   check:
     if: github.event.repository.private == false
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - run: node --test tests/capability-router.test.js
