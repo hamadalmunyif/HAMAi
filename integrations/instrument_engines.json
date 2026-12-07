@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "policy": {
+    "maxCost": 0,
+    "privateAudioExternal": false,
+    "requireAssetLicense": true
+  },
+  "engines": [
+    {
+      "id": "surge",
+      "repo": "https://github.com/surge-synthesizer/surge",
+      "readmeBlob": "aa38defd4db7f6914336c75ea8fe108a4428cb54",
+      "role": "synthesis",
+      "ready": false
+    },
+    {
+      "id": "mts-esp",
+      "repo": "https://github.com/ODDSound/MTS-ESP",
+      "readmeBlob": "2ff7c64d0f2874025a606b03db50e4d371784432",
+      "role": "shared dynamic tuning",
+      "ready": false
+    },
+    {
+      "id": "stk",
+      "repo": "https://github.com/thestk/stk",
+      "readmeBlob": "27c1f0efd51867487d645481910d5e5478a02489",
+      "role": "physical synthesis research",
+      "ready": false
+    },
+    {
+      "id": "sfizz",
+      "repo": "https://github.com/sfztools/sfizz",
+      "readmeBlob": "7f30fb95fc55dd957c95b3be860f8dc84836475a",
+      "role": "SFZ sample playback",
+      "ready": false
+    },
+    {
+      "id": "fluidsynth",
+      "repo": "https://github.com/FluidSynth/fluidsynth",
+      "readmeBlob": "4944435ac749799045798852ba024eb6ac993106",
+      "role": "SF2 playback",
+      "ready": false
+    }
+  ],
+  "families": {
+    "plucked": [
+      "oud",
+      "qanun",
+      "semsimiyya",
+      "guitar",
+      "harp"
+    ],
+    "bowed": [
+      "rababa",
+      "violin",
+      "viola",
+      "cello",
+      "contrabass"
+    ],
+    "wind": [
+      "ney",
+      "mizmar",
+      "flute",
+      "clarinet",
+      "saxophone",
+      "trumpet"
+    ],
+    "keys": [
+      "piano",
+      "organ",
+      "accordion",
+      "synth"
+    ],
+    "percussion": [
+      "zir",
+      "duff",
+      "mirwas",
+      "riq",
+      "bongos",
+      "congas",
+      "drums",
+      "steelpan"
+    ]
+  },
+  "requiredEvidence": [
+    "pinned_engine_revision",
+    "asset_license",
+    "measured_pitch_error",
+    "independent_voice_retuning",
+    "audition"
+  ]
+}
