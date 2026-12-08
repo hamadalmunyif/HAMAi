@@ -1,0 +1,161 @@
+{
+  "title": "Bayader Maestro 52",
+  "bpm": 66,
+  "key": "E minor",
+  "duration_seconds": 193,
+  "players": 52,
+  "note_events": 2989,
+  "renderer": "FluidSynth TimGM6mb",
+  "sample_rate": 22050,
+  "player_groups": [
+    {
+      "ids": [
+        1,
+        8
+      ],
+      "instrument": "piano"
+    },
+    {
+      "ids": [
+        9,
+        18
+      ],
+      "instrument": "violin"
+    },
+    {
+      "ids": [
+        19,
+        22
+      ],
+      "instrument": "viola"
+    },
+    {
+      "ids": [
+        23,
+        26
+      ],
+      "instrument": "cello"
+    },
+    {
+      "ids": [
+        27,
+        28
+      ],
+      "instrument": "contrabass"
+    },
+    {
+      "ids": [
+        29,
+        29
+      ],
+      "instrument": "zamzamiya proxy"
+    },
+    {
+      "ids": [
+        30,
+        30
+      ],
+      "instrument": "guitar"
+    },
+    {
+      "ids": [
+        31,
+        42
+      ],
+      "instrument": "GM percussion"
+    },
+    {
+      "ids": [
+        43,
+        52
+      ],
+      "instrument": "winds"
+    }
+  ],
+  "lead_handoffs": [
+    {
+      "start_bar": 1,
+      "player": 1,
+      "next_player": 43
+    },
+    {
+      "start_bar": 5,
+      "player": 43,
+      "next_player": 44
+    },
+    {
+      "start_bar": 9,
+      "player": 44,
+      "next_player": 29
+    },
+    {
+      "start_bar": 13,
+      "player": 29,
+      "next_player": 43
+    },
+    {
+      "start_bar": 17,
+      "player": 43,
+      "next_player": 48
+    },
+    {
+      "start_bar": 21,
+      "player": 48,
+      "next_player": 9
+    },
+    {
+      "start_bar": 25,
+      "player": 9,
+      "next_player": 46
+    },
+    {
+      "start_bar": 29,
+      "player": 46,
+      "next_player": 43
+    },
+    {
+      "start_bar": 33,
+      "player": 43,
+      "next_player": 30
+    },
+    {
+      "start_bar": 37,
+      "player": 30,
+      "next_player": 52
+    },
+    {
+      "start_bar": 41,
+      "player": 52,
+      "next_player": 43
+    },
+    {
+      "start_bar": 45,
+      "player": 43,
+      "next_player": 2
+    },
+    {
+      "start_bar": 49,
+      "player": 2,
+      "next_player": 43
+    },
+    {
+      "start_bar": 53,
+      "player": 43,
+      "next_player": null
+    }
+  ],
+  "artifacts": [
+    "HAMAi_Maestro52.mp3",
+    "HAMAi_Maestro52.wav",
+    "HAMAi_Maestro52_parts.zip",
+    "HAMAi_Maestro52_score.json",
+    "maestro52.py"
+  ],
+  "artifact_storage": "conversation runtime only; binary and full score not uploaded to GitHub",
+  "status": "rendered_not_listening_validated",
+  "limitations": [
+    "GM proxies",
+    "No external STK or sfizz integration",
+    "MIDI parts rather than engraved notation"
+  ]
+}
