@@ -1,0 +1,88 @@
+{
+  "bpm": 66,
+  "duration": 193,
+  "scales": {
+    "Saba": [
+      0,
+      150,
+      300,
+      400,
+      700,
+      800,
+      1000
+    ],
+    "Bayati": [
+      0,
+      150,
+      300,
+      500,
+      700,
+      800,
+      1000
+    ],
+    "Hijaz": [
+      0,
+      100,
+      400,
+      500,
+      700,
+      800,
+      1000
+    ],
+    "Nahawand": [
+      0,
+      200,
+      300,
+      500,
+      700,
+      800,
+      1100
+    ]
+  },
+  "sections": [
+    "Saba",
+    "Saba",
+    "Bayati",
+    "Saba",
+    "Hijaz",
+    "Nahawand",
+    "Bayati",
+    "Saba",
+    "Hijaz",
+    "Saba",
+    "Nahawand",
+    "Saba",
+    "Saba"
+  ],
+  "players": 4,
+  "events": 638,
+  "lead_rotation": [
+    1,
+    2,
+    3,
+    4,
+    1,
+    2,
+    3,
+    4,
+    1,
+    2,
+    3,
+    4,
+    1
+  ],
+  "echo_ms": [
+    37,
+    71,
+    454.545,
+    681.818
+  ],
+  "renderer": "FluidSynth TimGM6mb",
+  "sample_rate": 44100,
+  "status": "rendered_not_listening_validated",
+  "limitations": [
+    "Saba-inspired pitch collection, not validated maqam sayr",
+    "SoundFont piano, not Meta samples",
+    "audio and full score local only"
+  ]
+}
