@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "hamadalmunyif/MIDI-GPT",
+    "revision": "e8516c280c002e924479ffc099c910e2679a9a75",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/YouAndOrchestra",
+    "revision": "2bdbc84b9ddc20ffe8324e8cf04c9d4fd6864ce8",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/audiocraft",
+    "revision": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/basic-pitch",
+    "revision": "fa5997af0a8210982619003269994a1be25eddf3",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/sfizz",
+    "revision": "636caaeebadfe1ba33e7ea38258784f2d5387f11",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/Tone.js",
+    "revision": "8a5f0c8db4a3c3bda1f6f5a483dbbb450d51c126",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/VSCO-2-CE",
+    "revision": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/Meta-open-sound",
+    "revision": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "status": "verified_fork_not_installed"
+  }
+]
