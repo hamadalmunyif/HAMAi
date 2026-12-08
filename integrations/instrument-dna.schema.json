@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "tradition",
+    "excitation",
+    "sources",
+    "evidence_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "tradition": {
+      "type": "string"
+    },
+    "excitation": {
+      "enum": [
+        "pluck",
+        "bow",
+        "air",
+        "membrane",
+        "struck_string",
+        "idiophone",
+        "hybrid"
+      ]
+    },
+    "tuning_cents": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "range_cents": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "gestures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "physical_parameters": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "rights"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "rights": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence_status": {
+      "enum": [
+        "hypothesis",
+        "documented",
+        "measured",
+        "validated"
+      ]
+    }
+  }
+}
