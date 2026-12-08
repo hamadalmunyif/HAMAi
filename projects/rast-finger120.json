@@ -1,0 +1,19 @@
+{
+  "bpm": 120,
+  "duration_seconds": 98,
+  "players": 4,
+  "hand_tracks": 8,
+  "note_events": 660,
+  "tuning": {
+    "F_cents": 50,
+    "C_cents": 50
+  },
+  "renderer": "FluidSynth key tuning",
+  "rhythm": "HAMAi_FivePulse120.wav",
+  "status": "rendered_not_listening_validated",
+  "limitations": [
+    "heuristic fingering",
+    "MIDI export lacks microtonal tuning",
+    "audio and source local only"
+  ]
+}
