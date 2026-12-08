@@ -1,0 +1,101 @@
+{
+  "status": "headers_reviewed_not_executed",
+  "control_range": [
+    0,
+    128
+  ],
+  "models": [
+    {
+      "model": "Saxofony",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Saxofony.h",
+      "blob": "40d97c330a2535cfefbcc2929fcc3064a759bd8c",
+      "controls": {
+        "reed_stiffness": 2,
+        "reed_aperture": 26,
+        "noise": 4,
+        "blow_position": 11,
+        "vibrato_frequency": 29,
+        "vibrato_gain": 1,
+        "breath_pressure": 128
+      }
+    },
+    {
+      "model": "Bowed",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Bowed.h",
+      "blob": "b204896f8d5f4b5e1fc52dcaaab81759c9552874",
+      "controls": {
+        "bow_pressure": 2,
+        "bow_position": 4,
+        "vibrato_frequency": 11,
+        "vibrato_gain": 1,
+        "bow_velocity": 100,
+        "volume": 128
+      }
+    },
+    {
+      "model": "Flute",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Flute.h",
+      "blob": "956d6950cf4295bc0b01a561d8190b787282618b",
+      "controls": {
+        "jet_delay": 2,
+        "noise": 4,
+        "vibrato_frequency": 11,
+        "vibrato_gain": 1,
+        "breath_pressure": 128
+      }
+    },
+    {
+      "model": "Clarinet",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Clarinet.h",
+      "blob": "2064267ebfee2ca8c5a00c3f9bb8a6f5a56809c3",
+      "controls": {
+        "reed_stiffness": 2,
+        "noise": 4,
+        "vibrato_frequency": 11,
+        "vibrato_gain": 1,
+        "breath_pressure": 128
+      }
+    },
+    {
+      "model": "Mandolin",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Mandolin.h",
+      "blob": "b11750bd823ec20a3b2227aaaa11006d4b3d4a8e",
+      "controls": {
+        "body_size": 2,
+        "pluck_position": 4,
+        "sustain": 11,
+        "detuning": 1,
+        "microphone_position": 128
+      }
+    },
+    {
+      "model": "Plucked",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Plucked.h",
+      "blob": "54253423402f9fcd2ef684c795dd394d5e204348",
+      "controls": {}
+    },
+    {
+      "model": "ModalBar",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/ModalBar.h",
+      "blob": "cbfc3dc01026a61c27278f6a010f93b2df4e8b29",
+      "controls": {
+        "stick_hardness": 2,
+        "stick_position": 4,
+        "direct_stick_mix": 8,
+        "volume": 128
+      }
+    },
+    {
+      "model": "Drummer",
+      "source": "https://github.com/hamadalmunyif/stk/blob/master/include/Drummer.h",
+      "blob": "fcdf71e7b1545b84703515b22b790f13201799f8",
+      "controls": {}
+    }
+  ],
+  "limitations": [
+    "No native qanun or oud model established",
+    "No renderer compiled",
+    "Control mappings are model-specific",
+    "Piano requires sample engine"
+  ]
+}
