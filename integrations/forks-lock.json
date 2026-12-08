@@ -38,5 +38,10 @@
     "repo": "hamadalmunyif/Meta-open-sound",
     "revision": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
     "status": "verified_fork_not_installed"
+  },
+  {
+    "repo": "hamadalmunyif/VCSL",
+    "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+    "status": "verified_fork_not_installed"
   }
 ]
