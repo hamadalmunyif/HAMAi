@@ -1,0 +1,68 @@
+{
+  "repositories": [
+    {
+      "repo": "MiniDraco/musical-instruments-master-list",
+      "license": "NOASSERTION",
+      "branch": "main",
+      "sha": "551f5d46b324b0f06efbac4bec2ec99a81aac9e2",
+      "url": "https://github.com/MiniDraco/musical-instruments-master-list"
+    },
+    {
+      "repo": "MTG/arab-andalusian-music",
+      "license": null,
+      "branch": "master",
+      "sha": "7cd85192bec35b1bd319e0de9967f2073fbdd3ad",
+      "url": "https://github.com/MTG/arab-andalusian-music"
+    },
+    {
+      "repo": "josephbakarji/maqamnet",
+      "license": "MIT",
+      "branch": "main",
+      "sha": "a6554e4f4cfa0ed741fffddfb6b7ccdc291ba5e8",
+      "url": "https://github.com/josephbakarji/maqamnet"
+    },
+    {
+      "repo": "MTG/essentia",
+      "license": "AGPL-3.0",
+      "branch": "master",
+      "sha": "df27f949d7827a43b4afc216fd5c788454b0f8a4",
+      "url": "https://github.com/MTG/essentia"
+    },
+    {
+      "repo": "grame-cncm/faust",
+      "license": "NOASSERTION",
+      "branch": "master-dev",
+      "sha": "b5d30e19f15cc877081c524cdd4e97c1a9ef3cd0",
+      "url": "https://github.com/grame-cncm/faust"
+    },
+    {
+      "repo": "thestk/stk",
+      "license": "NOASSERTION",
+      "branch": "master",
+      "sha": "6aacd357d76250bb7da2b1ddf675651828784bbc",
+      "url": "https://github.com/thestk/stk"
+    },
+    {
+      "repo": "magenta/ddsp",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "sha": "676aa9d8016e9b0e962d02cb9133081439e4a435",
+      "url": "https://github.com/magenta/ddsp"
+    },
+    {
+      "repo": "cuthbertLab/music21",
+      "license": "BSD-3-Clause",
+      "branch": "master",
+      "sha": "40e95ae567fe8b8e35317447dc74d5cdbb2fb83d",
+      "url": "https://github.com/cuthbertLab/music21"
+    },
+    {
+      "repo": "opensheetmusicdisplay/opensheetmusicdisplay",
+      "license": "BSD-3-Clause",
+      "branch": "develop",
+      "sha": "3bfed9f002360c06ee036272fb412d4e2d2edb83",
+      "url": "https://github.com/opensheetmusicdisplay/opensheetmusicdisplay"
+    }
+  ],
+  "policy": "Review license before integration; no forks created by this operation"
+}
