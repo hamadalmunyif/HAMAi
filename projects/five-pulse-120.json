@@ -1,0 +1,51 @@
+{
+  "bpm": 120,
+  "duration_seconds": 98,
+  "sample_rate": 44100,
+  "signature": [
+    {
+      "seconds": 0,
+      "hz": 73,
+      "type": "dum"
+    },
+    {
+      "seconds": 0.25,
+      "hz": 310,
+      "type": "tak"
+    },
+    {
+      "seconds": 0.375,
+      "hz": 440,
+      "type": "tak"
+    },
+    {
+      "seconds": 0.625,
+      "hz": 110,
+      "type": "dum"
+    },
+    {
+      "seconds": 0.875,
+      "hz": 587,
+      "type": "tak"
+    }
+  ],
+  "echo_seconds": [
+    0.031,
+    0.067,
+    0.375
+  ],
+  "sections_seconds": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "renderer": "custom damped sinusoidal and noise synthesis",
+  "status": "rendered",
+  "limitations": [
+    "synthetic percussion, not authentic heritage instrument samples",
+    "inspired cross rhythms, not ethnographic transcription",
+    "audio and source local only"
+  ]
+}
