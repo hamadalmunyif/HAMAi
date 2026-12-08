@@ -1,0 +1,168 @@
+{
+  "status": "readme_reviewed_not_integrated",
+  "engines": [
+    {
+      "repo": "hamadalmunyif/basic-pitch",
+      "role": "transcription",
+      "input": "isolated instrument audio",
+      "output": "note events and bends",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/MIDI-GPT",
+      "role": "composition",
+      "input": "seed MIDI and constraints",
+      "output": "multitrack MIDI",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/YouAndOrchestra",
+      "role": "arrangement",
+      "input": "composition brief",
+      "output": "score and evaluation",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/stk",
+      "role": "physical_render",
+      "input": "performance events",
+      "output": "PCM",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/sfizz",
+      "role": "sample_render",
+      "input": "SFZ and performance events",
+      "output": "PCM",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/VCSL",
+      "role": "sample_assets",
+      "input": "licensed sample selection",
+      "output": "SFZ assets",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/VSCO-2-CE",
+      "role": "orchestra_assets",
+      "input": "licensed sample selection",
+      "output": "SFZ assets",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/Meta-open-sound",
+      "role": "piano_guitar_assets",
+      "input": "licensed sample selection",
+      "output": "SFZ assets",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/Tone.js",
+      "role": "browser_playback",
+      "input": "timed events or stems",
+      "output": "interactive playback",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    },
+    {
+      "repo": "hamadalmunyif/audiocraft",
+      "role": "experimental_generation",
+      "input": "prompt",
+      "output": "audio",
+      "status": "readme_reviewed",
+      "required_gates": [
+        "license_review",
+        "pinned_revision",
+        "install",
+        "smoke_test",
+        "adapter_test"
+      ]
+    }
+  ],
+  "acceptance": {
+    "piece": "Bayader",
+    "bpm": 66,
+    "tonic": "E minor",
+    "players": 52,
+    "lead": "saxophone",
+    "continuous_percussion": true,
+    "required": [
+      "independent parts",
+      "phrase development",
+      "breath rests",
+      "sample provenance",
+      "rendered audio",
+      "browser playback"
+    ]
+  },
+  "limitations": [
+    "No dependencies installed by this manifest",
+    "No training or inference executed",
+    "AudioCraft isolated environment required",
+    "YouAndOrchestra agent workflow dependency must be evaluated",
+    "Arabic instrument samples and maqam performance data not established"
+  ]
+}
