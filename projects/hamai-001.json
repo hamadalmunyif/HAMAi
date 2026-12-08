@@ -1,0 +1,29 @@
+{
+  "title": "بيادر — HAMAi 001",
+  "bpm": 66,
+  "key": "E minor",
+  "duration_seconds": 193,
+  "signature_midi": [
+    59,
+    57,
+    55,
+    54,
+    52
+  ],
+  "chords": [
+    "Em7",
+    "Cmaj7",
+    "Am7",
+    "B7"
+  ],
+  "tracks": [
+    "piano",
+    "bass",
+    "guitar",
+    "strings",
+    "flute",
+    "percussion"
+  ],
+  "renderer": "FluidSynth / TimGM6mb",
+  "status": "instrumental rendered externally; listening and voice pending"
+}
