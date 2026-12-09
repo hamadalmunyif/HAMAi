@@ -1,0 +1,63 @@
+{
+  "status": "readme_reviewed_not_installed",
+  "sources": [
+    {
+      "repo": "breakfastquay/rubberband",
+      "readme_blob_sha": "ce3a6d03429cfe178f0fded5452d6c2a4d3298a3",
+      "license": "GPL-2.0-or-later or commercial",
+      "role": "optional"
+    },
+    {
+      "repo": "signalsmith-audio/signalsmith-stretch",
+      "readme_blob_sha": "c3c57e737003bb671abb95158ef3f1e4aa318ab3",
+      "license": "verify",
+      "role": "native stretch"
+    },
+    {
+      "repo": "magenta/ddsp",
+      "readme_blob_sha": "4cb34c79877f7629ddd9e98fbd3fba4b5dfba632",
+      "license": "verify code and weights",
+      "role": "research"
+    },
+    {
+      "repo": "mmorise/World",
+      "readme_blob_sha": "19340f860a13e186a11cd13b450d04886991161c",
+      "license": "modified BSD per README",
+      "role": "voice analysis"
+    },
+    {
+      "repo": "Rikorose/DeepFilterNet",
+      "readme_blob_sha": "ebbeefba153ea0636b8484b1bd37e989514ca72f",
+      "license": "verify code and weights",
+      "role": "speech cleanup"
+    },
+    {
+      "repo": "facebookresearch/demucs",
+      "readme_blob_sha": "fe7e77b992b7918eba9491119d313abf5bc3eff1",
+      "license": "verify code and weights",
+      "role": "separation; unmaintained"
+    },
+    {
+      "repo": "spotify/pedalboard",
+      "readme_blob_sha": "60dc17366206163b2904f0aa0448891be3d49f29",
+      "license": "GPL-3.0",
+      "role": "optional effects"
+    },
+    {
+      "repo": "audacity/audacity",
+      "readme_blob_sha": "92c12c2c1853859cd008f4728563ba62f5d046c4",
+      "license": "GPL-3.0",
+      "role": "reference only"
+    }
+  ],
+  "gates": [
+    "pin commit not README blob",
+    "review licenses",
+    "install isolated backend",
+    "smoke test",
+    "measure pitch and duration",
+    "preserve original",
+    "listen compare"
+  ],
+  "default_pitch_change_cents": 0
+}

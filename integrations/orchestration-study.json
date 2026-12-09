@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "url": "https://fourscoreandmore.org/openscore/",
+      "license": "CC0",
+      "role": "scores"
+    },
+    {
+      "url": "https://gitlab.com/algomus.fr/orchestration",
+      "role": "texture annotations",
+      "license": "verify before ingestion"
+    },
+    {
+      "url": "https://github.com/iis-mctl/mctl-symphony-dataset",
+      "role": "form and orchestral layers",
+      "license": "verify before ingestion"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/33900/33900-h/33900-h.htm",
+      "role": "orchestration pedagogy"
+    }
+  ],
+  "event_fields": [
+    "player_id",
+    "instrument",
+    "start_beat",
+    "duration_beats",
+    "pitch_cents",
+    "velocity",
+    "articulation",
+    "attack",
+    "release",
+    "breath",
+    "phrase_role",
+    "dynamic_curve"
+  ],
+  "status": "research_sources_not_ingested"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "repo": "ACE-Music/ACE-Step-1.5",
+      "blob": "f5c20302cde16e37e8a17ea28308495371befbfa",
+      "path": "README.md",
+      "interfaces": [
+        "uv run acestep-api",
+        "vocal2bgm",
+        "repaint",
+        "cover"
+      ],
+      "status": "documentation_reviewed"
+    },
+    {
+      "repo": "HeartMuLa/heartlib",
+      "blob": "d2ba28ebab8e53305d722465c370bb55e39b96cc",
+      "path": "README.md",
+      "interfaces": [
+        "HeartTranscriptor",
+        "HeartCodec",
+        "HeartMuLa"
+      ],
+      "status": "documentation_reviewed"
+    },
+    {
+      "repo": "HeartMuLa/MuLaCover",
+      "blob": "f02a5bf190c3ee7fedd70e727ced4539d3cbb0fd",
+      "path": "examples/cover_song_generation.md",
+      "entry": "examples/run_cover_song_generation.py",
+      "inputs": [
+        "ref_audio OR melody_midi + chord_midi",
+        "optional drum_midi",
+        "lyrics",
+        "tags",
+        "seed"
+      ],
+      "dependencies": [
+        "YourMT3",
+        "ChordNet",
+        "HeartCodec",
+        "Qwen3-Embedding"
+      ],
+      "access": "private release candidate weights require authorized access",
+      "status": "blocked_pending_access_and_gpu"
+    }
+  ],
+  "hamai_extension": [
+    "continuous_pitch_cents",
+    "phoneme_timing",
+    "breath_spans",
+    "instrument_articulation",
+    "pulse_contract"
+  ],
+  "training_performed": false
+}

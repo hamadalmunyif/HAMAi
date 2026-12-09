@@ -1,0 +1,56 @@
+[
+  {
+    "repo": "Metacreation-Lab/MIDI-GPT",
+    "revision": "e8516c280c002e924479ffc099c910e2679a9a75",
+    "status": "candidate",
+    "url": "https://github.com/Metacreation-Lab/MIDI-GPT"
+  },
+  {
+    "repo": "shibuiwilliam/YouAndOrchestra",
+    "revision": "2bdbc84b9ddc20ffe8324e8cf04c9d4fd6864ce8",
+    "status": "candidate",
+    "url": "https://github.com/shibuiwilliam/YouAndOrchestra"
+  },
+  {
+    "repo": "facebookresearch/audiocraft",
+    "revision": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+    "status": "candidate",
+    "url": "https://github.com/facebookresearch/audiocraft"
+  },
+  {
+    "repo": "sgossner/VCSL",
+    "revision": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+    "status": "candidate",
+    "url": "https://github.com/sgossner/VCSL"
+  },
+  {
+    "repo": "sgossner/VSCO-2-CE",
+    "revision": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "status": "candidate",
+    "url": "https://github.com/sgossner/VSCO-2-CE"
+  },
+  {
+    "repo": "facebookincubator/Meta-open-sound",
+    "revision": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "status": "candidate",
+    "url": "https://github.com/facebookincubator/Meta-open-sound"
+  },
+  {
+    "repo": "spotify/basic-pitch",
+    "revision": "fa5997af0a8210982619003269994a1be25eddf3",
+    "status": "candidate",
+    "url": "https://github.com/spotify/basic-pitch"
+  },
+  {
+    "repo": "sfztools/sfizz",
+    "revision": "636caaeebadfe1ba33e7ea38258784f2d5387f11",
+    "status": "candidate",
+    "url": "https://github.com/sfztools/sfizz"
+  },
+  {
+    "repo": "Tonejs/Tone.js",
+    "revision": "8a5f0c8db4a3c3bda1f6f5a483dbbb450d51c126",
+    "status": "candidate",
+    "url": "https://github.com/Tonejs/Tone.js"
+  }
+]

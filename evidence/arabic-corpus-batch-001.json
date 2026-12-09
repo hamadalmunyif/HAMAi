@@ -1,0 +1,125 @@
+{
+  "source": "MTG/arab-andalusian-music",
+  "available": 153,
+  "reports": [
+    {
+      "path": "scores-musicxml/01da143e-4224-4692-8e6c-1d55f6de8a6d.xml",
+      "blob": "cc022152e0bc6e60f88b0215d442341cf8f580e6",
+      "events": 5421,
+      "pitches": {
+        "F:0": 128,
+        "E:0": 661,
+        "F:1": 401,
+        "G:0": 1104,
+        "D:0": 729,
+        "A:0": 558,
+        "B:0": 658,
+        "C:0": 475
+      },
+      "note_types": {
+        "half": 92,
+        "quarter": 2112,
+        "16th": 937,
+        "eighth": 2279
+      },
+      "last_pitch_class": "G:0"
+    },
+    {
+      "path": "scores-musicxml/023b4a37-1ab4-4593-b03a-850ee0db8350.xml",
+      "blob": "f7651f9d8bff645c3185e75aabb7d512144ee625",
+      "events": 12395,
+      "pitches": {
+        "A:0": 1188,
+        "G:0": 1707,
+        "F:0": 1516,
+        "E:0": 2119,
+        "D:0": 1523,
+        "C:0": 1955,
+        "B:0": 692,
+        "B:-1": 50,
+        "E:-1": 1,
+        "F:1": 18
+      },
+      "note_types": {
+        "quarter": 3232,
+        "16th": 1202,
+        "eighth": 7664,
+        "half": 282,
+        "whole": 13
+      },
+      "last_pitch_class": "C:0"
+    },
+    {
+      "path": "scores-musicxml/02b76946-deec-48cf-9007-770c37b6c3cc.xml",
+      "blob": "e34f94aaae69ed8ecf44fe09dbb52e623b471a45",
+      "events": 5760,
+      "pitches": {
+        "G:0": 956,
+        "A:0": 772,
+        "E:0": 1024,
+        "D:0": 840,
+        "C:0": 569,
+        "F:1": 193,
+        "F:0": 518,
+        "B:0": 146,
+        "B:-1": 48
+      },
+      "note_types": {
+        "eighth": 4053,
+        "half": 52,
+        "quarter": 700,
+        "16th": 955
+      },
+      "last_pitch_class": "A:0"
+    },
+    {
+      "path": "scores-musicxml/0386e377-7212-43e5-89b6-7f4c42d0ae74.xml",
+      "blob": "4c02e9efa40adf58eb14128fa2b49b900090fb15",
+      "events": 12421,
+      "pitches": {
+        "D:0": 1466,
+        "C:0": 1327,
+        "E:0": 2584,
+        "F:0": 1763,
+        "A:0": 1037,
+        "G:0": 1836,
+        "B:0": 644,
+        "B:-1": 97,
+        "F:1": 20
+      },
+      "note_types": {
+        "quarter": 3646,
+        "eighth": 7166,
+        "half": 194,
+        "16th": 1402,
+        "whole": 5
+      },
+      "last_pitch_class": "D:0"
+    },
+    {
+      "path": "scores-musicxml/03e555c6-a480-4e11-aef7-231891c4f4e6.xml",
+      "blob": "5dfc223b3af3662b657bb478e0468c875c60f9e7",
+      "events": 3576,
+      "pitches": {
+        "E:0": 701,
+        "A:0": 488,
+        "G:0": 564,
+        "D:0": 592,
+        "F:1": 165,
+        "F:0": 107,
+        "C:0": 377,
+        "B:0": 117,
+        "B:-1": 7
+      },
+      "note_types": {
+        "whole": 4,
+        "half": 25,
+        "quarter": 524,
+        "16th": 549,
+        "eighth": 2473
+      },
+      "last_pitch_class": "D:0"
+    }
+  ],
+  "limitations": "Written note types, not actual performance durations; no inferred oud fingering; source scores not redistributed"
+}

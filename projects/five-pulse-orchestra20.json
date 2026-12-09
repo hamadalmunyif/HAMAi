@@ -1,0 +1,30 @@
+{
+  "bpm": 120,
+  "duration_seconds": 98,
+  "key": "D minor",
+  "rhythm_source": "HAMAi_FivePulse120.wav",
+  "players": 20,
+  "note_events": 1202,
+  "lead_rotation": [
+    "Piano",
+    "Alto sax",
+    "Qanun proxy",
+    "Flute",
+    "Violin",
+    "Accordion",
+    "Oboe",
+    "Nylon guitar",
+    "Clarinet",
+    "Trumpet",
+    "Steel drums",
+    "Alto sax"
+  ],
+  "lead_section_seconds": 8,
+  "renderer": "FluidSynth TimGM6mb independent tracks plus original rhythm WAV",
+  "status": "rendered_not_listening_validated",
+  "limitations": [
+    "GM proxies",
+    "full audio MIDI and code local only",
+    "no external engine integration"
+  ]
+}

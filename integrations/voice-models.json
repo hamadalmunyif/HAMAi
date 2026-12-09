@@ -1,0 +1,32 @@
+[
+  {
+    "id": "openai/whisper-large-v3",
+    "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+    "license": "apache-2.0",
+    "role": "transcription"
+  },
+  {
+    "id": "speechbrain/spkrec-ecapa-voxceleb",
+    "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+    "license": "apache-2.0",
+    "role": "speaker evaluation"
+  },
+  {
+    "id": "facebook/hubert-base-ls960",
+    "revision": "dba3bb02fda4248b6e082697eee756de8fe8aa8a",
+    "license": "apache-2.0",
+    "role": "content features"
+  },
+  {
+    "id": "facebook/wav2vec2-xls-r-300m",
+    "revision": "1a640f32ac3e39899438a2931f9924c02f080a54",
+    "license": "apache-2.0",
+    "role": "multilingual features"
+  },
+  {
+    "id": "m-a-p/MERT-v1-95M",
+    "revision": "12af15fef9d0ac838c3f475bfbbf26d2060dd4f5",
+    "license": "cc-by-nc-4.0",
+    "role": "research only"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "id": "bayader",
+  "title": "بيادر",
+  "bpm": 66,
+  "subdivision": 2,
+  "key": "E minor",
+  "target_seconds": 193,
+  "signature_midi": [
+    59,
+    57,
+    55,
+    54,
+    52
+  ],
+  "chords": [
+    "Em7",
+    "Cmaj7",
+    "Am7",
+    "B7"
+  ],
+  "sections": [
+    {
+      "bar": 0,
+      "name": "intro"
+    },
+    {
+      "bar": 4,
+      "name": "verse",
+      "lyrics": [
+        "أتخيّلك مثل الفضا",
+        "وانتي بيادر",
+        "يا قريبة بسط الحشا",
+        "كنك بدر عالي وناير"
+      ]
+    },
+    {
+      "bar": 12,
+      "name": "chorus",
+      "lyrics": [
+        "يا بيادر يا بيادر",
+        "فيك قلبي دوم حاير"
+      ]
+    },
+    {
+      "bar": 20,
+      "name": "instrumental"
+    },
+    {
+      "bar": 28,
+      "name": "verse"
+    },
+    {
+      "bar": 36,
+      "name": "chorus"
+    },
+    {
+      "bar": 44,
+      "name": "dance outro"
+    }
+  ],
+  "status": "synthetic guide; vocal pending"
+}

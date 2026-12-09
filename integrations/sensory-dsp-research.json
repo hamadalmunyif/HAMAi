@@ -1,0 +1,147 @@
+{
+  "status": "research_shortlist_not_installed",
+  "repositories": [
+    {
+      "repo": "librosa/librosa",
+      "url": "https://github.com/librosa/librosa",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "MTG/essentia",
+      "url": "https://github.com/MTG/essentia",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "aubio/aubio",
+      "url": "https://github.com/aubio/aubio",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "marl/crepe",
+      "url": "https://github.com/marl/crepe",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "maxrmorrison/torchcrepe",
+      "url": "https://github.com/maxrmorrison/torchcrepe",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "YannickJadoul/Parselmouth",
+      "url": "https://github.com/YannickJadoul/Parselmouth",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "CPJKU/madmom",
+      "url": "https://github.com/CPJKU/madmom",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "spotify/pedalboard",
+      "url": "https://github.com/spotify/pedalboard",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "signalsmith-audio/signalsmith-stretch",
+      "url": "https://github.com/signalsmith-audio/signalsmith-stretch",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "juce-framework/JUCE",
+      "url": "https://github.com/juce-framework/JUCE",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "grame-cncm/faust",
+      "url": "https://github.com/grame-cncm/faust",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "magenta/ddsp",
+      "url": "https://github.com/magenta/ddsp",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "xiph/rnnoise",
+      "url": "https://github.com/xiph/rnnoise",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "meyda/meyda",
+      "url": "https://github.com/meyda/meyda",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "bbc/ebur128",
+      "url": "https://github.com/bbc/ebur128",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "jiixyj/libebur128",
+      "url": "https://github.com/jiixyj/libebur128",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "MTG/arab-andalusian-music",
+      "url": "https://github.com/MTG/arab-andalusian-music",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    },
+    {
+      "repo": "josephbakarji/maqamnet",
+      "url": "https://github.com/josephbakarji/maqamnet",
+      "license_gate": "verify code and weights separately",
+      "integration_status": "candidate"
+    }
+  ],
+  "architecture": {
+    "offline": [
+      "librosa",
+      "Parselmouth",
+      "torchcrepe",
+      "Essentia"
+    ],
+    "realtime": [
+      "aubio",
+      "Meyda",
+      "JUCE",
+      "Faust"
+    ],
+    "effects": [
+      "pedalboard",
+      "signalsmith-stretch",
+      "DDSP"
+    ],
+    "validation": [
+      "libebur128"
+    ],
+    "maqam": [
+      "arab-andalusian-music",
+      "maqamnet"
+    ]
+  },
+  "rules": [
+    "retain original audio",
+    "no automatic emotion certainty",
+    "preserve continuous pulse",
+    "protect lead register",
+    "no pitch correction by default",
+    "measure latency and mono compatibility"
+  ]
+}

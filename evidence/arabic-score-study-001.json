@@ -1,0 +1,101 @@
+{
+  "source": "https://github.com/MTG/arab-andalusian-music/blob/master/scores-musicxml/01da143e-4224-4692-8e6c-1d55f6de8a6d.xml",
+  "blob": "cc022152e0bc6e60f88b0215d442341cf8f580e6",
+  "notes": 5421,
+  "pitched": 4714,
+  "pitch_classes": {
+    "F:0": 128,
+    "E:0": 661,
+    "F:1": 401,
+    "G:0": 1104,
+    "D:0": 729,
+    "A:0": 558,
+    "B:0": 658,
+    "C:0": 475
+  },
+  "first": [
+    {
+      "step": "F",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "E",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "F",
+      "octave": 4,
+      "alter": 1
+    },
+    {
+      "step": "G",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "F",
+      "octave": 4,
+      "alter": 1
+    },
+    {
+      "step": "G",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "F",
+      "octave": 4,
+      "alter": 1
+    },
+    {
+      "step": "G",
+      "octave": 4,
+      "alter": 0
+    }
+  ],
+  "last": [
+    {
+      "step": "A",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "B",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "B",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "A",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "B",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "C",
+      "octave": 5,
+      "alter": 0
+    },
+    {
+      "step": "A",
+      "octave": 4,
+      "alter": 0
+    },
+    {
+      "step": "G",
+      "octave": 4,
+      "alter": 0
+    }
+  ],
+  "status": "measured_score_not_oud_specific"
+}

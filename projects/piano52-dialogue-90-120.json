@@ -1,0 +1,108 @@
+{
+  "bpm": 90,
+  "inner_bpm": 120,
+  "ratio": "4:3",
+  "duration_seconds": 98,
+  "players": 52,
+  "note_events": 605,
+  "key": "D minor",
+  "phrase_beats": 12,
+  "phrases": [
+    {
+      "start_beat": 0,
+      "lead": 1,
+      "answer": 14,
+      "counter": 27,
+      "bass": 40
+    },
+    {
+      "start_beat": 12,
+      "lead": 2,
+      "answer": 15,
+      "counter": 28,
+      "bass": 41
+    },
+    {
+      "start_beat": 24,
+      "lead": 3,
+      "answer": 16,
+      "counter": 29,
+      "bass": 42
+    },
+    {
+      "start_beat": 36,
+      "lead": 4,
+      "answer": 17,
+      "counter": 30,
+      "bass": 43
+    },
+    {
+      "start_beat": 48,
+      "lead": 5,
+      "answer": 18,
+      "counter": 31,
+      "bass": 44
+    },
+    {
+      "start_beat": 60,
+      "lead": 6,
+      "answer": 19,
+      "counter": 32,
+      "bass": 45
+    },
+    {
+      "start_beat": 72,
+      "lead": 7,
+      "answer": 20,
+      "counter": 33,
+      "bass": 46
+    },
+    {
+      "start_beat": 84,
+      "lead": 8,
+      "answer": 21,
+      "counter": 34,
+      "bass": 47
+    },
+    {
+      "start_beat": 96,
+      "lead": 9,
+      "answer": 22,
+      "counter": 35,
+      "bass": 48
+    },
+    {
+      "start_beat": 108,
+      "lead": 10,
+      "answer": 23,
+      "counter": 36,
+      "bass": 49
+    },
+    {
+      "start_beat": 120,
+      "lead": 11,
+      "answer": 24,
+      "counter": 37,
+      "bass": 50
+    },
+    {
+      "start_beat": 132,
+      "lead": 12,
+      "answer": 25,
+      "counter": 38,
+      "bass": 51
+    }
+  ],
+  "sources": [
+    "YouAndOrchestra README: plan/realizer and conversation",
+    "MIDI-GPT README: density, duration, silence controls",
+    "HAMAi core/phrase_school.py"
+  ],
+  "renderer": "FluidSynth TimGM6mb",
+  "status": "rendered_not_listening_validated",
+  "limitations": [
+    "hand authored rules, upstream models not executed",
+    "full score and audio local only",
+    "no verified acoustic piano samples"
+  ]
+}

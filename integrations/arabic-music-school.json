@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "url": "https://github.com/MTG/arab-andalusian-music",
+      "role": "MusicXML corpus"
+    },
+    {
+      "url": "https://github.com/Music-Intelligence-Lab/DiArMaqAr",
+      "role": "tuning and modulation"
+    },
+    {
+      "url": "https://github.com/josephbakarji/maqamnet",
+      "role": "pitch distribution"
+    },
+    {
+      "url": "https://www.arabicmusicalscores.com/free-sheetmusic/",
+      "role": "oud exercises"
+    },
+    {
+      "url": "https://musilogue.com/docs/jamil_bashir_kapris.pdf",
+      "role": "fingering"
+    },
+    {
+      "url": "https://izif.com/uploads/OF101Eng.pdf",
+      "role": "picking"
+    }
+  ],
+  "policy": "verify licenses before copying scores or training; preserve provenance",
+  "performance_fields": [
+    "course",
+    "finger",
+    "pick_direction",
+    "pitch_cents",
+    "onset",
+    "duration",
+    "damping",
+    "slide",
+    "phrase_role"
+  ],
+  "evidence": "evidence/arabic-score-study-001.json"
+}

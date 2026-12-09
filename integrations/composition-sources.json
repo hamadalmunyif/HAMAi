@@ -1,0 +1,42 @@
+{
+  "status": "research candidates; not installed",
+  "engines": [
+    [
+      "MIDI-GPT",
+      "https://github.com/Metacreation-Lab/MIDI-GPT",
+      "symbolic infill"
+    ],
+    [
+      "YouAndOrchestra",
+      "https://github.com/shibuiwilliam/YouAndOrchestra",
+      "form and orchestration"
+    ],
+    [
+      "AudioCraft",
+      "https://github.com/facebookresearch/audiocraft",
+      "neural audio; verify weight license"
+    ],
+    [
+      "Strudel",
+      "https://strudel.cc/",
+      "pattern sequencing"
+    ]
+  ],
+  "libraries": [
+    [
+      "Meta Open Sound",
+      "https://github.com/facebookincubator/Meta-open-sound",
+      "CC0 instrument samples"
+    ],
+    [
+      "VCSL",
+      "https://github.com/sgossner/VCSL",
+      "CC0 catalog; verify individual assets"
+    ],
+    [
+      "VSCO",
+      "https://github.com/sgossner/VSCO-2-CE",
+      "verify individual asset terms"
+    ]
+  ]
+}

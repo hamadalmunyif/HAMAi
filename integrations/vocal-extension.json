@@ -1,0 +1,47 @@
+{
+  "status": "six_readmes_reviewed_no_models_installed",
+  "sources": [
+    {
+      "repo": "openvpi/DiffSinger",
+      "readme_blob": "b7cd4dde07dcd0515c065b3875c04cabb5a5fbb8",
+      "role": "score_to_singing"
+    },
+    {
+      "repo": "Plachtaa/seed-vc",
+      "readme_blob": "2caf62fdedd40ee83aecae0aad80ca9933b222e0",
+      "role": "reference_conversion"
+    },
+    {
+      "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+      "readme_blob": "80d0652f22891b426df6d817d50b94f514be085b",
+      "role": "trained_conversion"
+    },
+    {
+      "repo": "mmorise/World",
+      "readme_blob": "19340f860a13e186a11cd13b450d04886991161c",
+      "role": "analysis"
+    },
+    {
+      "repo": "MontrealCorpusTools/Montreal-Forced-Aligner",
+      "readme_blob": "ae83e09a288db76a118d1dc9b88d84855a77cf40",
+      "role": "alignment"
+    },
+    {
+      "repo": "m-bain/whisperX",
+      "readme_blob": "931de933b73f675c3b2337a01b803ca55bba6460",
+      "role": "transcription"
+    }
+  ],
+  "unverified": [
+    "stakira/OpenUtau"
+  ],
+  "gates": [
+    "code and model license",
+    "private reference",
+    "Arabic phoneme coverage",
+    "microtonal pitch test",
+    "listening validation"
+  ],
+  "preferred": "DiffSinger guide then Seed-VC singing conversion",
+  "fallback": "human sung guide then conversion"
+}

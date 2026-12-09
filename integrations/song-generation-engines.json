@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "engines": [
+    {
+      "id": "ace-step-1.5",
+      "repo": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "code_license": "MIT",
+      "roles": [
+        "generate",
+        "cover",
+        "repaint",
+        "separate",
+        "vocal2bgm"
+      ],
+      "status": "research_verified"
+    },
+    {
+      "id": "heartmula",
+      "repo": "https://github.com/HeartMuLa/heartlib",
+      "code_license": "Apache-2.0",
+      "roles": [
+        "generate",
+        "lyrics_transcription",
+        "codec"
+      ],
+      "status": "research_verified"
+    },
+    {
+      "id": "diffrhythm",
+      "repo": "https://github.com/ASLP-lab/DiffRhythm",
+      "roles": [
+        "generate"
+      ],
+      "status": "candidate"
+    }
+  ],
+  "gates": [
+    "pin_revision",
+    "verify_weight_license",
+    "install",
+    "smoke_test",
+    "arabic_diction",
+    "microtonal_accuracy",
+    "pulse_continuity",
+    "private_reference_consent"
+  ],
+  "benchmark": {
+    "duration_seconds": 193,
+    "bpm": 66,
+    "subdivision": 2,
+    "lead_register": "low",
+    "dialect": "Najdi-Qassimi"
+  }
+}

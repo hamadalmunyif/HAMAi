@@ -1,0 +1,16 @@
+{
+  "title": "HAMAi 002",
+  "bpm": 112,
+  "duration_seconds": 193,
+  "key": "E minor",
+  "phrase": {
+    "attack_count": 10,
+    "attack_beats": 2,
+    "answer_count": 2,
+    "answer_beats": 2
+  },
+  "percussion_subdivision": 4,
+  "tracks": 13,
+  "renderer": "FluidSynth TimGM6mb",
+  "status": "rendered instrumental, subjective review pending"
+}
